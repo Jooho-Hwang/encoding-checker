@@ -3,7 +3,7 @@ from pathlib import Path
 from collections import defaultdict
 from charset_normalizer import from_bytes
 
-TARGET_EXT = {".c", ".cpp", ".h", ".hpp", ".md", ".qml", ".txt", ".tsv", ".csv", ".qrc", ".sh", ".py", ".xml", ".json", ".ts", ".desktop", ".service", ".css"}
+TARGET_EXT = {".c", ".cpp", ".h", ".hpp", ".md", ".qml", ".txt", ".tsv", ".csv", ".qrc", ".sh", ".py", ".xml", ".json", ".ts", ".desktop", ".service", ".css", ".svg"}
 
 def detect_encoding(file_path):
     try:
